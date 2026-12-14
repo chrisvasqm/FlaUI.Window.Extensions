@@ -4,7 +4,7 @@ Playwright-style locators, auto-waiting actions, and state queries for FlaUI.
 
 ## Getting Started
 
-Targets .NET 8 and .NET 10 (Windows).
+Targets .NET Framework 4.8, .NET 8 and .NET 10 (Windows).
 
 Install the package:
 
